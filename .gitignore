@@ -33,3 +33,6 @@ buildNumber.properties
 
 # Compiled output
 *.out
+
+# IntelliJ build output
+out/
